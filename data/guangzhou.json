@@ -1,0 +1,74 @@
+{
+  "id": "guangzhou",
+  "name": "广州核心区示例公交库",
+  "city": "广州",
+  "version": "2026.12",
+  "coordinateSystem": "WGS84",
+  "stops": [
+    {
+      "id": "gz_tower",
+      "name": "广州塔",
+      "lat": 23.106,
+      "lng": 113.32361
+    },
+    {
+      "id": "gz_tyxl",
+      "name": "体育西路",
+      "lat": 23.1315,
+      "lng": 113.321
+    },
+    {
+      "id": "gz_east",
+      "name": "广州东站",
+      "lat": 23.153494,
+      "lng": 113.319747
+    },
+    {
+      "id": "gz_main",
+      "name": "广州站",
+      "lat": 23.149444,
+      "lng": 113.257222
+    },
+    {
+      "id": "gz_south",
+      "name": "广州南站",
+      "lat": 22.9875,
+      "lng": 113.268611
+    }
+  ],
+  "lines": [
+    {
+      "id": "gz_line_3",
+      "name": "中轴干线",
+      "direction": "广州塔 ⇄ 广州东站",
+      "color": "#d97706",
+      "stops": [
+        "gz_tower",
+        "gz_tyxl",
+        "gz_east"
+      ]
+    },
+    {
+      "id": "gz_line_1",
+      "name": "老城联络线",
+      "direction": "广州站 ⇄ 广州东站",
+      "color": "#2563eb",
+      "stops": [
+        "gz_main",
+        "gz_tyxl",
+        "gz_east"
+      ]
+    },
+    {
+      "id": "gz_line_2",
+      "name": "南北枢纽线",
+      "direction": "广州南站 ⇄ 广州站",
+      "color": "#059669",
+      "stops": [
+        "gz_south",
+        "gz_tower",
+        "gz_main"
+      ]
+    }
+  ]
+}

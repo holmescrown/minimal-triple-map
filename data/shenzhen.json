@@ -1,0 +1,58 @@
+{
+  "id": "shenzhen",
+  "name": "深圳核心区示例公交库",
+  "city": "深圳",
+  "version": "2026.12",
+  "coordinateSystem": "WGS84",
+  "stops": [
+    {
+      "id": "sz_ft",
+      "name": "福田站",
+      "lat": 22.538333,
+      "lng": 114.056667
+    },
+    {
+      "id": "sz_cc",
+      "name": "市民中心",
+      "lat": 22.54444,
+      "lng": 114.05667
+    },
+    {
+      "id": "sz_hqb",
+      "name": "华强北",
+      "lat": 22.54565,
+      "lng": 114.087
+    },
+    {
+      "id": "sz_lh",
+      "name": "罗湖站",
+      "lat": 22.53111,
+      "lng": 114.11833
+    }
+  ],
+  "lines": [
+    {
+      "id": "sz_line_a",
+      "name": "福田-罗湖快线",
+      "direction": "福田站 ⇄ 罗湖站",
+      "color": "#2563eb",
+      "stops": [
+        "sz_ft",
+        "sz_cc",
+        "sz_hqb",
+        "sz_lh"
+      ]
+    },
+    {
+      "id": "sz_line_b",
+      "name": "中心环线",
+      "direction": "福田站 ⇄ 华强北",
+      "color": "#059669",
+      "stops": [
+        "sz_ft",
+        "sz_hqb",
+        "sz_lh"
+      ]
+    }
+  ]
+}

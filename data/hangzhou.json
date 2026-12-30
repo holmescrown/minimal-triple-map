@@ -1,0 +1,65 @@
+{
+  "id": "hangzhou",
+  "name": "杭州核心区示例公交库",
+  "city": "杭州",
+  "version": "2026.12",
+  "coordinateSystem": "WGS84",
+  "stops": [
+    {
+      "id": "hz_lxq",
+      "name": "龙翔桥",
+      "lat": 30.256944,
+      "lng": 120.159444
+    },
+    {
+      "id": "hz_fql",
+      "name": "凤起路",
+      "lat": 30.263889,
+      "lng": 120.159167
+    },
+    {
+      "id": "hz_wlgc",
+      "name": "武林广场",
+      "lat": 30.273056,
+      "lng": 120.158889
+    },
+    {
+      "id": "hz_cz",
+      "name": "城站",
+      "lat": 30.246944,
+      "lng": 120.176111
+    },
+    {
+      "id": "hz_east",
+      "name": "杭州东站",
+      "lat": 30.2935,
+      "lng": 120.2088
+    }
+  ],
+  "lines": [
+    {
+      "id": "hz_line_1",
+      "name": "西湖-东站干线",
+      "direction": "城站 ⇄ 杭州东站",
+      "color": "#e11d48",
+      "stops": [
+        "hz_cz",
+        "hz_lxq",
+        "hz_fql",
+        "hz_wlgc",
+        "hz_east"
+      ]
+    },
+    {
+      "id": "hz_line_2",
+      "name": "双站快线",
+      "direction": "城站 ⇄ 杭州东站（直达）",
+      "color": "#2563eb",
+      "stops": [
+        "hz_cz",
+        "hz_fql",
+        "hz_east"
+      ]
+    }
+  ]
+}

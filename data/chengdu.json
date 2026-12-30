@@ -1,0 +1,40 @@
+{
+  "id": "chengdu",
+  "name": "成都核心区示例公交库",
+  "city": "成都",
+  "version": "2026.12",
+  "coordinateSystem": "WGS84",
+  "stops": [
+    {
+      "id": "cd_tfgc",
+      "name": "天府广场",
+      "lat": 30.65997,
+      "lng": 104.06334
+    },
+    {
+      "id": "cd_cxl",
+      "name": "春熙路",
+      "lat": 30.65584,
+      "lng": 104.07707
+    },
+    {
+      "id": "cd_east",
+      "name": "成都东站",
+      "lat": 30.6311,
+      "lng": 104.139
+    }
+  ],
+  "lines": [
+    {
+      "id": "cd_line_2",
+      "name": "东站骨干线",
+      "direction": "天府广场 ⇄ 成都东站",
+      "color": "#d97706",
+      "stops": [
+        "cd_tfgc",
+        "cd_cxl",
+        "cd_east"
+      ]
+    }
+  ]
+}

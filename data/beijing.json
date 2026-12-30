@@ -1,0 +1,40 @@
+{
+  "id": "beijing",
+  "name": "北京核心区示例公交库",
+  "city": "北京",
+  "version": "2026.12",
+  "coordinateSystem": "WGS84",
+  "stops": [
+    { "id": "stop_xidan", "name": "西单", "lat": 39.907383, "lng": 116.374072 },
+    { "id": "stop_tam", "name": "天安门广场", "lat": 39.90333, "lng": 116.39167 },
+    { "id": "stop_qianmen", "name": "前门", "lat": 39.898653, "lng": 116.391659 },
+    { "id": "stop_wfj", "name": "王府井", "lat": 39.911156, "lng": 116.405275 },
+    { "id": "stop_dongdan", "name": "东单", "lat": 39.907314, "lng": 116.412858 },
+    { "id": "stop_bjz", "name": "北京站", "lat": 39.9023, "lng": 116.421 },
+    { "id": "stop_jgm", "name": "建国门", "lat": 39.907159, "lng": 116.429232 },
+    { "id": "stop_guomao", "name": "国贸", "lat": 39.90745, "lng": 116.455089 }
+  ],
+  "lines": [
+    {
+      "id": "line_1",
+      "name": "1路",
+      "direction": "西单 ⇄ 国贸（长安街干线）",
+      "color": "#2563eb",
+      "stops": ["stop_xidan", "stop_tam", "stop_wfj", "stop_dongdan", "stop_jgm", "stop_guomao"]
+    },
+    {
+      "id": "line_52",
+      "name": "52路",
+      "direction": "西单 ⇄ 建国门（前门-北京站线）",
+      "color": "#d97706",
+      "stops": ["stop_xidan", "stop_qianmen", "stop_bjz", "stop_jgm"]
+    },
+    {
+      "id": "line_104",
+      "name": "104路",
+      "direction": "王府井 ⇄ 前门（东单联络线）",
+      "color": "#059669",
+      "stops": ["stop_wfj", "stop_dongdan", "stop_bjz", "stop_qianmen"]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "shanghai",
+  "name": "上海核心区示例公交库",
+  "city": "上海",
+  "version": "2026.12",
+  "coordinateSystem": "WGS84",
+  "stops": [
+    { "id": "sh_xjh", "name": "徐家汇", "lat": 31.194444, "lng": 121.437778 },
+    { "id": "sh_jas", "name": "静安寺", "lat": 31.223083, "lng": 121.446221 },
+    { "id": "sh_rmgc", "name": "人民广场", "lat": 31.230889, "lng": 121.470306 },
+    { "id": "sh_njdl", "name": "南京东路", "lat": 31.238056, "lng": 121.484722 },
+    { "id": "sh_ljz", "name": "陆家嘴", "lat": 31.238195, "lng": 121.502262 },
+    { "id": "sh_sjdd", "name": "世纪大道", "lat": 31.228611, "lng": 121.527222 }
+  ],
+  "lines": [
+    {
+      "id": "sh_line_2",
+      "name": "2号线示例",
+      "direction": "静安寺 ⇄ 世纪大道（东西干线）",
+      "color": "#059669",
+      "stops": ["sh_jas", "sh_rmgc", "sh_njdl", "sh_ljz", "sh_sjdd"]
+    },
+    {
+      "id": "sh_line_15",
+      "name": "15路示例",
+      "direction": "徐家汇 ⇄ 南京东路（浦西联络线）",
+      "color": "#2563eb",
+      "stops": ["sh_xjh", "sh_jas", "sh_rmgc", "sh_njdl"]
+    },
+    {
+      "id": "sh_line_lujiazui",
+      "name": "浦东穿梭线",
+      "direction": "南京东路 ⇄ 世纪大道（过江线）",
+      "color": "#d97706",
+      "stops": ["sh_njdl", "sh_ljz", "sh_sjdd"]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "beijing",
+    "name": "北京",
+    "center": [
+      39.90333,
+      116.39167
+    ],
+    "file": "./data/beijing.json",
+    "version": "2026.12"
+  },
+  {
+    "id": "shanghai",
+    "name": "上海",
+    "center": [
+      31.230889,
+      121.470306
+    ],
+    "file": "./data/shanghai.json",
+    "version": "2026.12"
+  },
+  {
+    "id": "guangzhou",
+    "name": "广州",
+    "center": [
+      23.1315,
+      113.321
+    ],
+    "file": "./data/guangzhou.json",
+    "version": "2026.12"
+  },
+  {
+    "id": "shenzhen",
+    "name": "深圳",
+    "center": [
+      22.54444,
+      114.05667
+    ],
+    "file": "./data/shenzhen.json",
+    "version": "2026.12"
+  },
+  {
+    "id": "hangzhou",
+    "name": "杭州",
+    "center": [
+      30.263889,
+      120.159167
+    ],
+    "file": "./data/hangzhou.json",
+    "version": "2026.12"
+  },
+  {
+    "id": "chengdu",
+    "name": "成都",
+    "center": [
+      30.65997,
+      104.06334
+    ],
+    "file": "./data/chengdu.json",
+    "version": "2026.12"
+  }
+]
